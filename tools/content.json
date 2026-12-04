@@ -1,0 +1,1975 @@
+{
+ "seo": {
+  "title": "Prajwal Thapa — Product Designer | Graphic & Motion Designer",
+  "description": "Prajwal Thapa is a multidisciplinary designer based in Nepal, working across digital products, visual identities and motion."
+ },
+ "appearance": {
+  "colors": {
+   "paper": "#f4f3ef",
+   "ink": "#111111",
+   "inkMuted": "#666664",
+   "surfaceMuted": "#e9e8e3",
+   "accent": "#d4ff3f"
+  },
+  "accentEnabled": false,
+  "grain": true,
+  "motion": "standard",
+  "marquee": true
+ },
+ "profile": {
+  "name": "Prajwal Thapa",
+  "title": "Product Designer | Graphic & Motion Designer",
+  "location": "Nepal",
+  "timezone": "Asia/Kathmandu",
+  "email": "prajwalmagar93@gmail.com",
+  "availability": {
+   "status": "available",
+   "label": "Available for projects"
+  },
+  "socials": [
+   {
+    "platform": "linkedin",
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/prajwal-thapa-8b9981302/"
+   }
+  ],
+  "cv": {
+   "href": "/cv/Prajwal-Thapa-CV.pdf",
+   "label": "Download CV",
+   "fileName": "Prajwal-Thapa-CV.pdf"
+  }
+ },
+ "navigation": [
+  {
+   "label": "Home",
+   "href": "/"
+  },
+  {
+   "label": "Work",
+   "href": "/work"
+  },
+  {
+   "label": "About",
+   "href": "/about"
+  },
+  {
+   "label": "Contact",
+   "href": "/contact"
+  }
+ ],
+ "header": {
+  "menuLabel": "Menu",
+  "closeLabel": "Close menu",
+  "emailLabel": "Let's talk",
+  "socialsLabel": "Socials"
+ },
+ "home": {
+  "sections": [
+   {
+    "key": "hero",
+    "visible": true,
+    "numbered": false
+   },
+   {
+    "key": "selectedWork",
+    "visible": true,
+    "numbered": true
+   },
+   {
+    "key": "expertise",
+    "visible": true,
+    "numbered": true
+   },
+   {
+    "key": "about",
+    "visible": false,
+    "numbered": false
+   },
+   {
+    "key": "playground",
+    "visible": true,
+    "numbered": true
+   },
+   {
+    "key": "contact",
+    "visible": true,
+    "numbered": false
+   }
+  ]
+ },
+ "hero": {
+  "variant": "typography",
+  "marqueeText": "Prajwal Thapa",
+  "headline": "I design how things work, look and move.",
+  "intro": "",
+  "designation": "Product Designer | Graphic & Motion Designer",
+  "disciplines": [
+   "Product & UX Design",
+   "Graphic & Brand Design",
+   "Motion & AI-Assisted Design"
+  ],
+  "cta": {
+   "label": "View work",
+   "href": "/work"
+  },
+  "tags": []
+ },
+ "selectedWork": {
+  "title": "Selected Work",
+  "emptyText": "New work is on the way.",
+  "cta": {
+   "label": "See all work",
+   "href": "/work"
+  }
+ },
+ "projects": [
+  {
+   "slug": "lahv-parking-launch",
+   "number": 1,
+   "title": "Lahv+ Parking",
+   "client": "anka Ek",
+   "summary": "Website and mobile app launch for Lahv+ Parking, live in Kathmandu Valley.",
+   "categories": [
+    "Product Design"
+   ],
+   "year": 2026,
+   "status": "published",
+   "featured": true,
+   "cover": {
+    "kind": "image",
+    "src": "/media/projects/lahv-parking-live.jpg",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Lahv+ Parking launch visual: 'We are live' above the Lahv+ Parking website on a laptop and the mobile app on a phone, on a blue background with store download buttons."
+   },
+   "presentation": {
+    "background": "#2f55ee",
+    "theme": "dark",
+    "fit": "contain",
+    "span": "half",
+    "inset": 0
+   },
+   "caseStudy": {
+    "intro": "Lahv+ Parking helps people find, book and save on parking across Kathmandu Valley, on the web and in apps for Android and iOS.",
+    "meta": {
+     "role": "Designer: UX/UI, Graphics & Social Media",
+     "focus": "Website · Mobile app · Launch visual"
+    },
+    "liveUrl": "https://parking.lahvplus.com",
+    "contribution": {
+     "mine": [
+      "UX/UI design for the Lahv+ Parking website and app screens",
+      "Graphics and social media posts, including the launch visual"
+     ],
+     "team": []
+    },
+    "blocks": [
+     {
+      "type": "section",
+      "kind": "overview",
+      "label": "Overview",
+      "body": [
+       "The launch visual brings the website and the mobile app together in one frame, alongside the Google Play and App Store links.",
+       "The website opens on “Parking Simplified.” with a search for parking lots nearby. The app shows the selected vehicle, its parking status and parking areas near you.",
+       "According to the live site, Lahv+ Parking serves Kathmandu, Lalitpur and Bhaktapur: drivers find and book lots and start sessions by QR code, lot owners manage occupancy and rates, and partner businesses can cover customers’ parking."
+      ]
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f3f6",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/lahv-web-hero.jpg",
+       "width": 1590,
+       "height": 757,
+       "alt": "Lahv+ Parking website home: headline 'Parking, sorted. Right on the map.' with a parking search and a map of nearby lots."
+      },
+      "caption": "Website home: a search for spots and areas beside a live map of lots near you."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f3f6",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/lahv-web-audiences.jpg",
+       "width": 1590,
+       "height": 817,
+       "alt": "Lahv+ website section 'Built for everyone around a parking space' with three cards for drivers, parking lot owners and businesses."
+      },
+      "caption": "One platform for three audiences: drivers, parking lot owners and businesses."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f3f6",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/lahv-web-how.jpg",
+       "width": 1590,
+       "height": 982,
+       "alt": "Lahv+ website: 'Discover. Park. Save.' three-step flow above a blue banner asking people to suggest a parking lot."
+      },
+      "caption": "How it works in three steps, and a prompt to suggest a lot near you."
+     },
+     {
+      "type": "heading",
+      "text": "Graphics"
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/lahv-how-it-works.jpg",
+       "width": 2400,
+       "height": 1413,
+       "alt": "Infographic 'How Lahv+ Parking Works': an isometric parking lot with seven numbered steps from check-in to scan or search at exit, and an All-in-One Core Tools panel."
+      },
+      "caption": "How Lahv+ Parking works: one connected workflow from entry to exit."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/lahv-still-circling.jpg",
+       "width": 2400,
+       "height": 800,
+       "alt": "Blue banner reading 'Still circling?' with the Nepali line 'अझै पार्किङ खोज्दै हुनुहुन्छ?' and 'Find a spot and check in within 30 seconds.' beside a dotted route from a bike to the Parking pin."
+      },
+      "caption": "Banner: “Still circling?” in English and Nepali."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/lahv-signage.jpg",
+       "width": 2400,
+       "height": 1351,
+       "alt": "Street parking signage concept: blue Scan to Park pole wraps with QR codes, a Motorcycle Parking sign, bay numbers P101 to P108 and rules signs above a row of parked motorcycles."
+      },
+      "caption": "Signage system: Scan to Park pole wraps, bay numbers and rules signs."
+     },
+     {
+      "type": "heading",
+      "text": "Social media posts"
+     },
+     {
+      "type": "gallery",
+      "columns": 2,
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/lahv-post-park-kathmandu.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “The smarter way to park in Kathmandu is already in your pocket.” over a blue-tinted temple square and phone outline, with Google Play and App Store badges."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/lahv-post-live-now.jpg",
+         "width": 1080,
+         "height": 1369,
+         "alt": "Social post: “We are live now!” with a laptop showing the Parking Simplified site, a phone, glowing parking bays with a car and a motorcycle, and download badges."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "notes": "Confirm role (web UI, app UI, launch visual), collaborators and timeline. Add real screens for a fuller case study."
+  },
+  {
+   "slug": "aok-enterprise-launch",
+   "number": 2,
+   "title": "a-OK Enterprise",
+   "client": "anka Ek",
+   "summary": "Launch of a-OK Enterprise, a corporate gifting platform for recognising employees, clients and partners.",
+   "categories": [
+    "UI/UX Design"
+   ],
+   "year": 2026,
+   "status": "published",
+   "featured": true,
+   "cover": {
+    "kind": "image",
+    "src": "/media/projects/aok-enterprise-launch.jpg",
+    "width": 1200,
+    "height": 1213,
+    "alt": "a-OK Enterprise launch visual: 'We are live' above a laptop showing the corporate gifting website, on a dark indigo background."
+   },
+   "presentation": {
+    "background": "#15132c",
+    "theme": "dark",
+    "fit": "contain",
+    "span": "half",
+    "inset": 8
+   },
+   "caseStudy": {
+    "intro": "a-OK Enterprise is a corporate gifting platform that helps businesses recognise employees, clients and partners.",
+    "meta": {
+     "role": "Product Designer (UX/UI) & Social Media Designer",
+     "focus": "Website · Launch visual"
+    },
+    "liveUrl": "https://enterprise.aok.community",
+    "contribution": {
+     "mine": [
+      "Product design (UX/UI) for the a-OK Enterprise website",
+      "Social media posts, including the launch visual"
+     ],
+     "team": []
+    },
+    "blocks": [
+     {
+      "type": "section",
+      "kind": "overview",
+      "label": "Overview",
+      "body": [
+       "The website leads with “Corporate Gifting Made Simple, Scalable, & Kind.”, with routes to start gifting or book a demo, and previews of gift suggestions and recognition messages.",
+       "According to the live site, it brings procurement, gifting and delivery into one system: bulk and campaign gifting, a recipient database with important dates, order and budget tracking, and a coffee network of 40+ cafés."
+      ]
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f7f4fb",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/aok-ent-web-hero.jpg",
+       "width": 1295,
+       "height": 830,
+       "alt": "a-OK Enterprise website hero: 'Corporate Gifting Made Simple, Scalable, & Kind.' with gift suggestion and recognition cards."
+      },
+      "caption": "Website hero: gift suggestions and a recognition message beside the headline."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f7f4fb",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/aok-ent-web-steps.jpg",
+       "width": 1295,
+       "height": 720,
+       "alt": "a-OK Enterprise section 'Four steps to Flawless Gifting at scale' with icons for create campaign, add recipients, personalise gifts, analytics and insights."
+      },
+      "caption": "Four steps from campaign to analytics."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f7f4fb",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/aok-ent-web-why.jpg",
+       "width": 1295,
+       "height": 700,
+       "alt": "a-OK Enterprise section 'Why a-OK for gifting?' with six feature cards."
+      },
+      "caption": "Why a-OK for gifting: six benefits in one grid."
+     },
+     {
+      "type": "heading",
+      "text": "Graphics"
+     },
+     {
+      "type": "gallery",
+      "columns": 3,
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-roles.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “Different roles. Different tastes.” with two wrapped gift boxes and the enterprise.aok.community link."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-hampers.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “Hampers” with a category list (accessories, cake, dry sweets, skincare, fashions, fitness)."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-cakes.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “Cakes & gift boxes” with a 3D cake and a red gift box."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-gifting.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “Gifting shouldn’t mean the same hamper for everyone.” with a Browse the catalog button."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-coffee.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “Not everyone wants a hamper.” with a latte and a takeaway cup, coffee redeemable at 40+ cafés."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-tihar-playbook.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “The Tihar Gifting Playbook, 5 steps. Zero calls.” over marigolds and clay lamps."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-ghatasthapana.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Greeting post for Ghatasthapana with a copper kalash, wheat grass, marigolds and a lamp."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-last-call.jpg",
+         "width": 1080,
+         "height": 1350,
+         "alt": "Social post: “Last call before Tihar.” for Kaag Tihar, with a lit clay lamp and marigolds on a dark blue background."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-ent-dashain.jpg",
+         "width": 1190,
+         "height": 1684,
+         "alt": "Dashain poster: “This Dashain, a-OK Enterprise offers you a seamless gifting experience”, with Select, Prepare and Deliver steps."
+        }
+       }
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Motion graphics"
+     },
+     {
+      "type": "video",
+      "media": {
+       "kind": "video",
+       "src": "/media/projects/aok-how-it-works.mp4",
+       "poster": "/media/projects/aok-how-it-works-poster.jpg",
+       "width": 1080,
+       "height": 1350,
+       "alt": "Motion graphic explaining how a-OK Enterprise gifting works."
+      },
+      "caption": "How it works: a short motion graphic for a-OK Enterprise."
+     },
+     {
+      "type": "video",
+      "media": {
+       "kind": "video",
+       "src": "/media/projects/aok-dashain-film.mp4",
+       "poster": "/media/projects/aok-dashain-film-poster.jpg",
+       "width": 1920,
+       "height": 1080,
+       "alt": "Dashain film: a widescreen motion graphic for a-OK Enterprise."
+      },
+      "caption": "Dashain film: widescreen motion graphic."
+     },
+     {
+      "type": "video",
+      "media": {
+       "kind": "video",
+       "src": "/media/projects/aok-thank-you-at-scale.mp4",
+       "poster": "/media/projects/aok-thank-you-at-scale-poster.jpg",
+       "width": 1920,
+       "height": 1080,
+       "alt": "Thank you at scale: a widescreen motion graphic for a-OK Enterprise."
+      },
+      "caption": "Thank you at scale: widescreen motion graphic."
+     }
+    ]
+   },
+   "notes": "Confirm role (website UI, launch visual) and collaborators. Live site verified 30 Nov 2026."
+  },
+  {
+   "slug": "pravaro-roster",
+   "number": 3,
+   "title": "Pravaro",
+   "client": "anka Ek",
+   "summary": "Website and product screens for an NDIS software suite: roster, compliance, payrun and a staff app.",
+   "categories": [
+    "Product Design"
+   ],
+   "year": 2026,
+   "status": "published",
+   "featured": true,
+   "cover": {
+    "kind": "image",
+    "src": "/media/projects/pravaro-home-square.jpg",
+    "width": 1800,
+    "height": 1800,
+    "alt": "Pravaro website home screen: headline 'Suite for Healthcare Heroes' above a dashboard preview with staff, client and shift counts, a confirmed shift card and a screening badge."
+   },
+   "presentation": {
+    "background": "#ece7fa",
+    "theme": "light",
+    "fit": "contain",
+    "span": "half",
+    "inset": 0
+   },
+   "caseStudy": {
+    "intro": "Pravaro is a connected software suite for NDIS providers. The first product, Roster & Scheduling, covers the roster, compliance, payrun and a staff app.",
+    "meta": {
+     "role": "Product Designer (UX/UI)",
+     "focus": "Roster · Compliance · Payrun · Staff app",
+     "tools": [
+      "Figma"
+     ]
+    },
+    "contribution": {
+     "mine": [
+      "UX/UI design in Figma: roster, compliance, payrun, staff app and website screens"
+     ],
+     "team": []
+    },
+    "blocks": [
+     {
+      "type": "section",
+      "kind": "overview",
+      "label": "Overview",
+      "body": [
+       "These are the website and product screens I designed in Figma for Pravaro. Each product area gets its own section: a roster calendar with recurring templates and conflict detection, a compliance dashboard for screening, certificates and incidents, SCHADS-aware payrun, and a mobile app for support workers."
+      ]
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f0fc",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/pravaro-roster-hub.jpg",
+       "width": 1800,
+       "height": 673,
+       "alt": "Pravaro Roster Hub: headline and feature list beside the roster calendar screen."
+      },
+      "caption": "Roster Hub: week and fortnight calendar, recurring templates and conflict detection."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f0fc",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/pravaro-compliance.jpg",
+       "width": 1800,
+       "height": 656,
+       "alt": "Pravaro Compliance and Monitoring: compliance dashboard with counts for screening, incidents and eligibility beside the feature list."
+      },
+      "caption": "Compliance & Monitoring: a dashboard of tiles for screening, certificates and incident follow-up."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f0fc",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/pravaro-payrun.jpg",
+       "width": 1800,
+       "height": 656,
+       "alt": "Pravaro SCHADS Payrun: timesheet administration table beside the feature list."
+      },
+      "caption": "SCHADS Payrun: timesheets from clock-in data, ready to export."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#f3f0fc",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/pravaro-staff-app.jpg",
+       "width": 1800,
+       "height": 673,
+       "alt": "Pravaro Staff App: a phone showing today's schedule beside the feature list."
+      },
+      "caption": "Staff app: shift list, clock-in and out, and progress notes."
+     },
+     {
+      "type": "section",
+      "kind": "custom",
+      "label": "About this page",
+      "body": [
+       "Names, numbers and quotes inside these screens are mock content from the design files, not real customers or results. A full process write-up will be added when the flows and research material are ready."
+      ]
+     }
+    ]
+   },
+   "notes": "Screens use mock data from the Figma files. Confirm role and any collaborators: a colleague also presents Pravaro as a case study."
+  },
+  {
+   "slug": "aok-community-nepal",
+   "number": 4,
+   "title": "a-OK Community",
+   "client": "anka Ek",
+   "summary": "Community site for a-OK in Nepal, where an act of kindness starts with a coffee.",
+   "categories": [
+    "Graphic Design"
+   ],
+   "year": 2026,
+   "status": "published",
+   "cover": {
+    "kind": "image",
+    "src": "/media/projects/aok-community-home.jpg",
+    "width": 1470,
+    "height": 779,
+    "alt": "a-OK community website home screen: a brown ring logo and the headline 'Your first act of Kindness is just a Coffee away!' with a Download the app button."
+   },
+   "presentation": {
+    "background": "#f3ece6",
+    "theme": "light",
+    "fit": "contain",
+    "span": "half",
+    "inset": 8
+   },
+   "caseStudy": {
+    "intro": "a-OK presents itself as a movement and not just an app. The Nepal community site invites people to start a ripple of kindness with a coffee and to download the app.",
+    "meta": {
+     "role": "Graphic & Social Media Designer",
+     "focus": "Graphics · Social media"
+    },
+    "liveUrl": "https://aok.community/np/",
+    "contribution": {
+     "mine": [
+      "Graphics and social media posts for a-OK in Nepal"
+     ],
+     "team": []
+    },
+    "blocks": [
+     {
+      "type": "section",
+      "kind": "overview",
+      "label": "Overview",
+      "body": [
+       "a-OK is a social activity app where people send a coffee or tea with a heartfelt message to friends, family or strangers. The recipient accepts the offer and redeems it for a drink at a participating café.",
+       "The Nepal community site presents a-OK as a movement and not just an app. It walks through how giving and receiving works, and brings together participating cafés, community events, business partners and early feedback, with a call to download the app.",
+       "My part was the graphics and social media posts that carry the a-OK look across the community."
+      ]
+     },
+     {
+      "type": "heading",
+      "text": "Graphics"
+     },
+     {
+      "type": "imageText",
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/aok-comm-cafe-partner.jpg",
+       "width": 1000,
+       "height": 2399,
+       "alt": "a-Ok app poster: the a-Ok logo, 'World's first flexible-gifting social media app', a phone showing the feed, and 'Redeem your coffee at Poetic Cafe, a-Ok cafe partner'."
+      },
+      "label": "Poster",
+      "title": "a-Ok cafe partner",
+      "body": [
+       "A tall poster for the a-Ok app: the logo and tagline, the feed on a phone, and a cafe partner where a gifted coffee can be redeemed."
+      ],
+      "side": "left"
+     },
+     {
+      "type": "gallery",
+      "columns": 4,
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-ram-navami.jpg",
+         "width": 1080,
+         "height": 1920,
+         "alt": "Shri Ram Navami greeting: an orange Devanagari title under a bow and arrow, with orange flowers."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-sonam-lhosar.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "Sonam Lhosar greeting in Devanagari on red, with a traditional cap."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-japanese-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "Japanese Culture Day: two seated figures in kimono before a folding screen, with cherry blossom."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-coffee-break.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "National Coffee Break Day: two colleagues with coffee in a kitchen."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-lunar-new-year.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "Lunar New Year: two dancers carrying rice bowls beneath red lanterns."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-womens-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "International Women's Day: three women in a close portrait."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-easter.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "Happy Easter Day: a rabbit in glasses painting a large pink egg."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-end-ramadan.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "End of Ramadan: a couple at a shared meal with dates and drinks."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-astronomy-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "International Astronomy Day: an astronaut floating among planets and a moon."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-sushi-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "International Sushi Day: a sushi chef holding a platter."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-cheesecake-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "National Cheese Cake Day: a chef finishing a slice of cheesecake."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-gourmet-coffee.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "International Gourmet Coffee Day: two people hugging oversized coffee cups."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-coconut-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "National Coconut Day: a couple on a beach with coconut drinks."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-coffee-day.jpg",
+         "width": 900,
+         "height": 1600,
+         "alt": "International Coffee Day: two people with hot and iced coffee."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-kaag-tihar.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Happy Kaag Tihar: a woman with folded hands, a crow on a leafy branch and a crow in flight, with an offering plate on a warm peach background."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-bright-side.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Look on the Bright Side Day: a person sitting on a golden hill under clouds and a sun."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-chhath-puja.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Happy Chhath Puja: a woman in a red sari carrying an offering tray beside a river at sunset."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-kukur-tihar.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Happy Kukur Tihar: a young man offering a puja plate to a dog wearing a marigold garland, on a yellow background."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-ancestor-day.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Ancestor Appreciation Day: three people in traditional Korean dress kneeling before an ancestral shrine with flowers and a candle."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-bhai-tika.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Happy Bhai Tika: a sister applying tika to her brother's forehead, with marigold garlands on a light blue background."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-saraswati-puja.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Happy Saraswati Puja: a veena among lotus flowers, peacock feathers and clouds."
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "notes": "Cover is a screenshot of the live site taken 30 Nov 2026. Add more of your social posts here when ready."
+  },
+  {
+   "slug": "nurse-aid-australia",
+   "number": 5,
+   "title": "Nurse Aid Australia",
+   "client": "Nurse Aid Australia",
+   "summary": "Brand identity for an NDIS care provider in South Australia: guidelines, print, email and merchandise.",
+   "categories": [
+    "Branding"
+   ],
+   "year": 2026,
+   "status": "published",
+   "featured": true,
+   "cover": {
+    "kind": "image",
+    "src": "/media/projects/naa-brand-statement.jpg",
+    "width": 1600,
+    "height": 1600,
+    "alt": "Nurse Aid Australia brand panel: the house-and-hand logo with the NDIS registered provider mark above a blue panel reading 'Complex Care. Clinical Authority. Documented Outcomes.' with the address, social icons and website."
+   },
+   "presentation": {
+    "background": "#ffffff",
+    "theme": "light",
+    "fit": "contain",
+    "span": "half",
+    "inset": 0
+   },
+   "caseStudy": {
+    "intro": "Nurse Aid Australia is a registered NDIS provider in South Australia. I worked on its brand identity as a remote Brand Designer, shaping how the logo, colours and layouts show up across print, email and merchandise.",
+    "meta": {
+     "role": "Brand Identity Designer",
+     "timeline": "Dec 2025 – Jun 2026",
+     "focus": "Brand identity · Print · Email · Merchandise"
+    },
+    "liveUrl": "https://nurseaidaustralia.com.au/",
+    "contribution": {
+     "mine": [
+      "Brand guidelines, logo system and visual identity assets for a consistent look across channels",
+      "Audience and business research to shape website requirements, user flows and high-fidelity mockups",
+      "Responsive email templates and visual marketing assets"
+     ],
+     "team": []
+    },
+    "blocks": [
+     {
+      "type": "section",
+      "kind": "overview",
+      "label": "Overview",
+      "body": [
+       "The identity pairs a house-and-hand mark with a calm blue and plum palette. It is applied to a tri-fold brochure, a monthly newsletter, a 2026 calendar and a set of merchandise mockups, so the brand reads the same everywhere a participant or family meets it.",
+       "Selected pieces are shown below. Some are mockups, shown as supplied."
+      ]
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#ffffff",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/naa-brochure-outer.jpg",
+       "width": 2316,
+       "height": 1722,
+       "alt": "Nurse Aid Australia tri-fold brochure, outside: a services checklist panel, a photo and contact panel, and a cover panel with the logo and the line 'Empowering Lives with Reliable, Person-centred care.'"
+      },
+      "caption": "Brochure, outside: why choose us, contact details and the cover panel."
+     },
+     {
+      "type": "image",
+      "width": "full",
+      "background": "#ffffff",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/naa-brochure-inside.jpg",
+       "width": 2316,
+       "height": 1722,
+       "alt": "Nurse Aid Australia tri-fold brochure, inside: who we are, vision and values, and a list of services, under three portrait photos."
+      },
+      "caption": "Brochure, inside: who we are, vision and values, and services."
+     },
+     {
+      "type": "heading",
+      "text": "Monthly newsletter"
+     },
+     {
+      "type": "gallery",
+      "columns": 3,
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-newsletter-1.jpg",
+         "width": 990,
+         "height": 2876,
+         "alt": "Nurse Aid Australia monthly newsletter, part 1 of 3: header, message from management, team news, community event and organisation update."
+        },
+        "caption": "Newsletter, part 1 of 3."
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-newsletter-2.jpg",
+         "width": 990,
+         "height": 3104,
+         "alt": "Newsletter, part 2 of 3: training dates, health and care tip, participant and team spotlights, community lunch and an NDIS news update."
+        },
+        "caption": "Part 2 of 3."
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-newsletter-3.jpg",
+         "width": 990,
+         "height": 3316,
+         "alt": "Newsletter, part 3 of 3: recipe of the month, supported living vacancies, staff meeting, birthdays and a word search."
+        },
+        "caption": "Part 3 of 3."
+       }
+      ]
+     },
+     {
+      "type": "image",
+      "width": "inset",
+      "background": "#ffffff",
+      "inset": 0,
+      "media": {
+       "kind": "image",
+       "src": "/media/projects/naa-calendar.jpg",
+       "width": 840,
+       "height": 400,
+       "alt": "Nurse Aid Australia 2026 calendar: a blue side panel with the logo and tagline beside twelve month tiles with public holidays marked."
+      },
+      "caption": "2026 calendar: twelve month tiles, public holidays marked."
+     },
+     {
+      "type": "gallery",
+      "columns": 2,
+      "aspect": "1 / 1",
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-hoodie.jpg",
+         "width": 1400,
+         "height": 1400,
+         "alt": "White hoodie with the Nurse Aid Australia logo on the chest."
+        },
+        "caption": "Hoodie"
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-coaster.jpg",
+         "width": 1200,
+         "height": 1200,
+         "alt": "Cork-backed coaster printed with the Nurse Aid Australia logo."
+        },
+        "caption": "Coaster"
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-notebook.jpg",
+         "width": 1400,
+         "height": 1400,
+         "alt": "Spiral notebook with the Nurse Aid Australia logo on the cover."
+        },
+        "caption": "Notebook"
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/naa-box.jpg",
+         "width": 1400,
+         "height": 1400,
+         "alt": "Storage box holding folded towels, printed with the Nurse Aid Australia logo."
+        },
+        "caption": "Storage box"
+       }
+      ]
+     }
+    ]
+   },
+   "notes": "Cover is the blue brand card (no website screenshot was supplied for this project). Role and dates follow the CV. Confirm the merchandise mockups and print pieces are fine to show publicly."
+  },
+  {
+   "slug": "tihar-2083-greeting",
+   "number": 4,
+   "title": "Tihar 2083 Greeting",
+   "client": "anka Ek",
+   "summary": "An animated festival greeting for anka Ek and its product brands.",
+   "categories": [
+    "Motion Design"
+   ],
+   "year": 2026,
+   "status": "archived",
+   "cover": {
+    "kind": "video",
+    "src": "/media/projects/tihar-2083.mp4",
+    "poster": "/media/projects/tihar-2083-poster.jpg",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Animated Tihar 2083 greeting for anka Ek: a lamp-lit courtyard with rangoli and marigolds at dusk, mountains behind, and the anka Ek product logos along the bottom."
+   },
+   "presentation": {
+    "background": "#141a2c",
+    "theme": "dark",
+    "fit": "contain",
+    "span": "half",
+    "inset": 8
+   }
+  },
+  {
+   "slug": "aok-thoughtful-gifting",
+   "number": 5,
+   "title": "Thoughtful Gifting",
+   "client": "a-OK Enterprise",
+   "summary": "A Tihar motion piece for a corporate gifting brand, cut for square and vertical feeds.",
+   "categories": [
+    "Motion Design"
+   ],
+   "year": 2026,
+   "status": "archived",
+   "cover": {
+    "kind": "video",
+    "src": "/media/projects/aok-gifting-1x1.mp4",
+    "poster": "/media/projects/aok-gifting-1x1-poster.jpg",
+    "width": 1080,
+    "height": 1080,
+    "alt": "Animated a-OK Enterprise Tihar greeting on cream: two diyas joined by a string of light, a blue gift box with a gold bow opening, then the a-OK Enterprise corporate gifting logo."
+   },
+   "presentation": {
+    "background": "#e2d8c9",
+    "theme": "light",
+    "fit": "contain",
+    "span": "half",
+    "inset": 8
+   }
+  },
+  {
+   "slug": "lahv-parking-pilot",
+   "number": 6,
+   "title": "Free Public Parking Pilot",
+   "client": "Lahv+ Parking",
+   "summary": "A bilingual three-panel brochure for a free public parking pilot in Lalitpur.",
+   "categories": [
+    "Graphic Design"
+   ],
+   "year": 2026,
+   "status": "archived",
+   "cover": {
+    "kind": "image",
+    "src": "/media/projects/lahv-parking-panels.jpg",
+    "width": 2400,
+    "height": 1299,
+    "alt": "Three panels of the Lahv+ Parking free public parking pilot brochure in English and Nepali: a blue cover, a dark three-step guide and a white key-information panel."
+   },
+   "presentation": {
+    "background": "#e4e2dc",
+    "theme": "light",
+    "fit": "contain",
+    "span": "half",
+    "inset": 6
+   }
+  },
+  {
+   "slug": "case-study-template",
+   "number": 99,
+   "title": "Case study template",
+   "client": "Placeholder",
+   "summary": "PLACEHOLDER: demonstrates every case-study block. Not published.",
+   "categories": [
+    "Product Design",
+    "Design Systems"
+   ],
+   "year": 2026,
+   "status": "draft",
+   "isPlaceholder": true,
+   "cover": {
+    "kind": "image",
+    "src": "/media/placeholder/screen-16x10.png",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Placeholder image"
+   },
+   "presentation": {
+    "background": "#e4e2dc",
+    "theme": "light",
+    "fit": "contain",
+    "span": "half",
+    "inset": 8
+   },
+   "caseStudy": {
+    "eyebrow": "Placeholder · Case study template",
+    "intro": "PLACEHOLDER: this draft shows every block the case-study template supports. Replace each block with real content, or delete the ones a project doesn't need.",
+    "meta": {
+     "role": "Placeholder: your role",
+     "timeline": "Placeholder: e.g. 8 weeks",
+     "collaborators": [
+      "Placeholder: product manager",
+      "Placeholder: engineer"
+     ],
+     "tools": [
+      "Figma",
+      "Cursor"
+     ],
+     "focus": "Placeholder: what the project covered"
+    },
+    "contribution": {
+     "mine": [
+      "Placeholder: what you did yourself",
+      "Placeholder: decisions you owned"
+     ],
+     "team": [
+      "Placeholder: what others did"
+     ]
+    },
+    "showToc": true,
+    "blocks": [
+     {
+      "type": "section",
+      "id": "problem",
+      "kind": "problem",
+      "label": "Problem statement",
+      "title": "Placeholder: the problem in one sentence",
+      "body": [
+       "Placeholder: who had the problem, why it mattered, and what constraints shaped the work."
+      ]
+     },
+     {
+      "type": "section",
+      "id": "research",
+      "kind": "research",
+      "label": "Research findings",
+      "body": [
+       "Placeholder: how the research was done."
+      ],
+      "items": [
+       "Placeholder finding one",
+       "Placeholder finding two",
+       "Placeholder finding three"
+      ]
+     },
+     {
+      "type": "image",
+      "media": {
+       "kind": "image",
+       "src": "/media/placeholder/wide-16x9.png",
+       "width": 2400,
+       "height": 1350,
+       "alt": "Placeholder full-width image"
+      },
+      "caption": "Placeholder: full-width image block."
+     },
+     {
+      "type": "section",
+      "id": "user-flows",
+      "kind": "userFlows",
+      "label": "User flows",
+      "body": [
+       "Placeholder: the key journeys and where they changed."
+      ],
+      "figures": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/placeholder/landscape-4x3.png",
+         "width": 1600,
+         "height": 1200,
+         "alt": "Placeholder user flow diagram"
+        },
+        "caption": "Placeholder: flow diagram."
+       }
+      ]
+     },
+     {
+      "type": "gallery",
+      "columns": 2,
+      "aspect": "19 / 16",
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/placeholder/landscape-4x3.png",
+         "width": 1600,
+         "height": 1200,
+         "alt": "Placeholder wireframe one"
+        },
+        "caption": "Placeholder: wireframe."
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/placeholder/landscape-4x3.png",
+         "width": 1600,
+         "height": 1200,
+         "alt": "Placeholder wireframe two"
+        },
+        "caption": "Placeholder: wireframe."
+       }
+      ]
+     },
+     {
+      "type": "section",
+      "id": "decisions",
+      "kind": "decisions",
+      "label": "Design decisions",
+      "items": [
+       "Placeholder decision and the reason for it",
+       "Placeholder decision and the trade-off it made"
+      ]
+     },
+     {
+      "type": "imageText",
+      "media": {
+       "kind": "image",
+       "src": "/media/placeholder/portrait-4x5.png",
+       "width": 1200,
+       "height": 1500,
+       "alt": "Placeholder detail image"
+      },
+      "label": "Detail",
+      "title": "Placeholder: image and text block",
+      "body": [
+       "Placeholder: explain one screen or component in detail."
+      ]
+     },
+     {
+      "type": "palette",
+      "colors": [
+       {
+        "name": "Ink",
+        "hex": "#111111",
+        "role": "Text"
+       },
+       {
+        "name": "Paper",
+        "hex": "#f4f3ef",
+        "role": "Background"
+       },
+       {
+        "name": "Muted",
+        "hex": "#e9e8e3",
+        "role": "Surfaces"
+       },
+       {
+        "name": "Accent",
+        "hex": "#3bb45a",
+        "role": "Status"
+       }
+      ]
+     },
+     {
+      "type": "typography",
+      "fonts": [
+       {
+        "family": "Manrope",
+        "weights": "500, 600",
+        "usage": "Placeholder: headings and body"
+       },
+       {
+        "family": "Geist Mono",
+        "weights": "500",
+        "usage": "Placeholder: labels and numbers"
+       }
+      ]
+     },
+     {
+      "type": "gallery",
+      "columns": 3,
+      "items": [
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/placeholder/portrait-4x5.png",
+         "width": 1200,
+         "height": 1500,
+         "alt": "Placeholder final screen one"
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/placeholder/portrait-4x5.png",
+         "width": 1200,
+         "height": 1500,
+         "alt": "Placeholder final screen two"
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/placeholder/portrait-4x5.png",
+         "width": 1200,
+         "height": 1500,
+         "alt": "Placeholder final screen three"
+        }
+       }
+      ]
+     },
+     {
+      "type": "quote",
+      "text": "Placeholder: a short quote from research or a stakeholder (with consent).",
+      "attribution": "Placeholder name, role"
+     },
+     {
+      "type": "divider"
+     },
+     {
+      "type": "section",
+      "id": "outcomes",
+      "kind": "outcomes",
+      "label": "Outcomes",
+      "body": [
+       "Placeholder: what shipped and what changed. Only real, verifiable results."
+      ]
+     },
+     {
+      "type": "section",
+      "id": "learnings",
+      "kind": "learnings",
+      "label": "Learnings",
+      "body": [
+       "Placeholder: what you would do differently."
+      ]
+     }
+    ]
+   },
+   "notes": "Template demo for review only."
+  }
+ ],
+ "expertiseSection": {
+  "title": "Expertise",
+  "intro": "Four disciplines, one practice: how things work, look and move.",
+  "labels": {
+   "skills": "Skills",
+   "tools": "Tools",
+   "projects": "Related work"
+  },
+  "additionalLabel": "Also",
+  "additional": []
+ },
+ "expertise": [
+  {
+   "number": 1,
+   "name": "Product & UX Design",
+   "subtitle": "Research · Flows · Prototypes",
+   "description": "End-to-end UI flows and interactive prototypes for complex digital features, shaped by UX research, usability reviews and feedback sessions.",
+   "skills": [
+    "UX research",
+    "User-centred design",
+    "Usability testing",
+    "Information architecture",
+    "Wireframing",
+    "High-fidelity prototyping"
+   ],
+   "tools": [
+    "Figma",
+    "Cursor",
+    "Claude AI"
+   ],
+   "projectSlugs": [
+    "lahv-parking-launch",
+    "aok-enterprise-launch",
+    "pravaro-roster"
+   ],
+   "media": {
+    "kind": "image",
+    "src": "/media/projects/lahv-parking-live.jpg",
+    "width": 1200,
+    "height": 1200,
+    "alt": "Lahv+ Parking launch visual showing the website on a laptop and the mobile app on a phone."
+   }
+  },
+  {
+   "number": 2,
+   "name": "Graphic & Brand Design",
+   "subtitle": "Identity · Guidelines · Campaigns",
+   "description": "Brand identities, logo systems and guidelines that keep product brands consistent, plus marketing graphics, email templates and print.",
+   "skills": [
+    "Brand identity",
+    "Logo design",
+    "Brand guidelines",
+    "Marketing graphics",
+    "Email design",
+    "Visual communication"
+   ],
+   "tools": [
+    "Figma",
+    "Affinity",
+    "Adobe Illustrator",
+    "Adobe Photoshop",
+    "Canva"
+   ],
+   "projectSlugs": [
+    "aok-enterprise-launch",
+    "lahv-parking-launch"
+   ],
+   "media": {
+    "kind": "image",
+    "src": "/media/projects/aok-enterprise-launch.jpg",
+    "width": 1200,
+    "height": 1213,
+    "alt": "a-OK Enterprise launch visual: 'We are live' above a laptop showing the corporate gifting website, on a dark indigo background."
+   }
+  },
+  {
+   "number": 3,
+   "name": "Motion & AI-Assisted Design",
+   "subtitle": "Loops · Social · AI workflows",
+   "description": "Motion graphics and animated social content for anka Ek's product brands, made with AI-assisted workflows using Claude AI.",
+   "skills": [
+    "Motion graphics",
+    "AI-assisted animation",
+    "Animated social media content"
+   ],
+   "tools": [
+    "Cavalry",
+    "Claude AI",
+    "Adobe Photoshop"
+   ],
+   "projectSlugs": []
+  },
+  {
+   "number": 4,
+   "name": "Design Systems",
+   "subtitle": "Components · Patterns · Handoff",
+   "description": "Reusable components and scalable patterns that keep interfaces consistent, built together with engineers and product managers.",
+   "skills": [
+    "Reusable components",
+    "Interface consistency",
+    "Scalable design patterns",
+    "Design-to-development collaboration"
+   ],
+   "tools": [
+    "Figma",
+    "Cursor"
+   ],
+   "projectSlugs": [
+    "pravaro-roster"
+   ],
+   "media": {
+    "kind": "image",
+    "src": "/media/projects/pravaro-components.jpg",
+    "width": 725,
+    "height": 906,
+    "alt": "Detail of the Pravaro roster screen: filter and import buttons, segmented controls for staff, client and site views, a date range picker, a conflicts badge and shift blocks."
+   }
+  }
+ ],
+ "toolkit": {
+  "title": "Tools",
+  "tools": [
+   "Figma",
+   "Claude AI",
+   "Cursor",
+   "Canva",
+   "Affinity",
+   "Cavalry",
+   "Adobe Photoshop",
+   "Adobe Lightroom",
+   "Adobe Illustrator"
+  ]
+ },
+ "about": {
+  "label": "Who am I",
+  "paragraphs": [
+   "I'm a Product Designer and Graphic & Motion Designer working across UX research, high-fidelity prototyping, brand identity and AI-assisted motion graphics.",
+   "My path runs from five years of data analysis at Cloud Factory, through leading a QA team at Invisible Technologies, to designing products, brands and motion at anka Ek."
+  ],
+  "pills": [
+   "UX Research",
+   "Usability Testing",
+   "Wireframing",
+   "Prototyping",
+   "Information Architecture",
+   "Design Systems",
+   "Brand Identity",
+   "Logo Design",
+   "Brand Guidelines",
+   "Motion Graphics",
+   "AI-Assisted Animation",
+   "Email Design"
+  ],
+  "facts": [
+   {
+    "value": "2018–23",
+    "label": "Data analysis · Cloud Factory"
+   },
+   {
+    "value": "2023–24",
+    "label": "Quality assurance · Invisible Technologies"
+   },
+   {
+    "value": "2024–now",
+    "label": "Product & graphic design · anka Ek"
+   },
+   {
+    "value": "BSc (Hons)",
+    "label": "Multimedia Technologies · London Met"
+   }
+  ],
+  "journeyLabel": "From data to design",
+  "cta": {
+   "label": "More about me",
+   "href": "/about"
+  },
+  "journey": [
+   {
+    "label": "Data",
+    "period": "2018 – 2023",
+    "roles": [
+     {
+      "title": "Data Analyst Specialist",
+      "org": "Cloud Factory",
+      "period": "Jul 2018 – Jul 2023"
+     }
+    ],
+    "pickedUp": [
+     "Exploratory data analysis",
+     "Behavioural trends",
+     "Data validation",
+     "Strategic reporting"
+    ]
+   },
+   {
+    "label": "Quality",
+    "period": "2023 – 2024",
+    "roles": [
+     {
+      "title": "Quality Assurance Specialist",
+      "org": "Invisible Technologies",
+      "period": "Aug 2023 – Mar 2024"
+     }
+    ],
+    "pickedUp": [
+     "QA team leadership",
+     "Design and functionality standards",
+     "Evaluation frameworks",
+     "Workflow optimisation"
+    ]
+   },
+   {
+    "label": "Design",
+    "period": "2024 – Now",
+    "roles": [
+     {
+      "title": "Product and Graphic Designer",
+      "org": "anka Ek",
+      "period": "Apr 2024 – Present"
+     },
+     {
+      "title": "Brand Designer (Remote)",
+      "org": "Nurse Aid Australia",
+      "period": "Dec 2025 – Jun 2026"
+     }
+    ],
+    "pickedUp": [
+     "UI flows and prototypes",
+     "Design systems",
+     "Brand guidelines",
+     "AI-assisted motion",
+     "UX research"
+    ]
+   }
+  ]
+ },
+ "experience": [
+  {
+   "company": "anka Ek",
+   "role": "Product and Graphic Designer",
+   "start": "2024-04",
+   "end": null,
+   "highlights": [
+    "Design end-to-end UI flows, interactive prototypes, and design systems for complex digital features.",
+    "Create AI-assisted motion graphics and animated social media posts for anka Ek projects using Claude AI.",
+    "Design brand guidelines and social media graphics that keep anka Ek's product brands visually consistent.",
+    "Conduct UX research, usability reviews, and feedback sessions to iterate rapidly on core product features.",
+    "Collaborate with engineers and product managers to translate feature requirements into high-fidelity designs and ensure seamless delivery."
+   ]
+  },
+  {
+   "company": "Nurse Aid Australia",
+   "role": "Brand Designer",
+   "remote": true,
+   "start": "2025-12",
+   "end": "2026-06",
+   "highlights": [
+    "Developed brand guidelines, logo systems, and visual identity assets for a consistent cross-platform look.",
+    "Conducted audience and business research to shape website requirements, user flows, and high-fidelity mockups.",
+    "Designed responsive email templates and visual marketing assets aligned with the brand's core design system."
+   ]
+  },
+  {
+   "company": "Invisible Technologies",
+   "role": "Quality Assurance Specialist",
+   "start": "2023-08",
+   "end": "2024-03",
+   "highlights": [
+    "Led a QA team enforcing design and functionality standards, improving output consistency and usability.",
+    "Implemented structured evaluation frameworks to track issues, streamline design-to-development handoffs, and optimize workflow efficiency."
+   ]
+  },
+  {
+   "company": "Cloud Factory",
+   "role": "Data Analyst Specialist",
+   "start": "2018-07",
+   "end": "2023-07",
+   "highlights": [
+    "Conducted exploratory data analysis on large datasets to uncover user behavioral trends and inform decisions.",
+    "Processed and validated qualitative and quantitative datasets to ensure high reliability for strategic reporting."
+   ]
+  }
+ ],
+ "education": [
+  {
+   "institution": "London Metropolitan University",
+   "qualification": "BSc (Hons) Multimedia Technologies",
+   "start": "2020-02",
+   "end": "2023-06",
+   "highlights": [
+    "Dissertation & Research: Executed user-centred research and usability studies on mobile and wearable interfaces to elevate cross-device user experience (UX) and design systems.",
+    "Prototyping & UX Design: Applied end-to-end design methodologies to prototype, evaluate, and refine user workflows for complex digital products."
+   ]
+  }
+ ],
+ "playground": {
+  "title": "Playground",
+  "label": "Side work",
+  "intro": "Loops, experiments and side work that don't need a full case study.",
+  "filterLabel": "Filter playground by category",
+  "cta": {
+   "label": "Open the playground",
+   "href": "/playground"
+  },
+  "items": [
+   {
+    "slug": "tihar-2083-loop",
+    "title": "Tihar 2083",
+    "category": "Motion loops",
+    "year": 2026,
+    "status": "draft",
+    "tools": [
+     "Claude AI"
+    ],
+    "media": {
+     "kind": "video",
+     "src": "/media/projects/tihar-2083.mp4",
+     "poster": "/media/projects/tihar-2083-poster.jpg",
+     "width": 1080,
+     "height": 1350,
+     "alt": "Animated Tihar 2083 greeting: a lamp-lit courtyard with rangoli and marigolds at dusk."
+    },
+    "notes": "Draft. Confirm tools before publishing."
+   },
+   {
+    "slug": "thoughtful-gifting-square",
+    "title": "Thoughtful Gifting",
+    "category": "Motion loops",
+    "year": 2026,
+    "status": "draft",
+    "description": "Square cut.",
+    "media": {
+     "kind": "video",
+     "src": "/media/projects/aok-gifting-1x1.mp4",
+     "poster": "/media/projects/aok-gifting-1x1-poster.jpg",
+     "width": 1080,
+     "height": 1080,
+     "alt": "Animated a-OK Enterprise Tihar greeting on cream with a gift box opening."
+    }
+   },
+   {
+    "slug": "thoughtful-gifting-vertical",
+    "title": "Thoughtful Gifting",
+    "category": "Motion loops",
+    "year": 2026,
+    "status": "draft",
+    "description": "Vertical cut for stories and reels.",
+    "media": {
+     "kind": "video",
+     "src": "/media/projects/aok-gifting-9x16.mp4",
+     "poster": "/media/projects/aok-gifting-9x16-poster.jpg",
+     "width": 1080,
+     "height": 1920,
+     "alt": "Vertical version of the a-OK Enterprise Tihar greeting."
+    }
+   }
+  ]
+ },
+ "workPage": {
+  "title": "Work",
+  "label": "Index",
+  "intro": "Product design, interfaces and launch visuals for anka Ek and its product brands.",
+  "allLabel": "All",
+  "filterLabel": "Filter work by category",
+  "countLabels": {
+   "one": "project",
+   "other": "projects"
+  },
+  "emptyText": "Nothing in this category yet.",
+  "caseStudy": {
+   "backLabel": "Back to work",
+   "eyebrowPrefix": "Case study",
+   "tocLabel": "Inside the project",
+   "liveLabel": "Visit live site",
+   "mineLabel": "What I did",
+   "teamLabel": "What the team did",
+   "contributionLabel": "Contribution",
+   "prevLabel": "Previous project",
+   "nextLabel": "Next project",
+   "lightboxLabels": {
+    "open": "View larger",
+    "close": "Close",
+    "prev": "Previous image",
+    "next": "Next image"
+   },
+   "metaLabels": {
+    "client": "Client",
+    "year": "Year",
+    "role": "Role",
+    "timeline": "Timeline",
+    "collaborators": "Collaborators",
+    "tools": "Tools",
+    "focus": "Focus"
+   }
+  }
+ },
+ "aboutPage": {
+  "title": "About",
+  "label": "About me",
+  "intro": "I'm Prajwal Thapa, a Product Designer and Graphic & Motion Designer based in Nepal.",
+  "bio": [
+   "I'm Prajwal Thapa, a Product Designer and Graphic & Motion Designer based in Nepal. I work across UX research, high-fidelity prototyping, brand identity and AI-assisted motion graphics.",
+   "I translate complex user needs into scalable design systems, intuitive interface flows and engaging animated content, and bridge design execution with technical and business requirements to keep product delivery on track.",
+   "Before design, I spent five years in data analysis at Cloud Factory and then led a QA team at Invisible Technologies."
+  ],
+  "labels": {
+   "journey": "Journey",
+   "journeyTitle": "From data to design",
+   "pickedUp": "Picked up",
+   "experience": "Experience",
+   "education": "Education",
+   "skills": "Skills",
+   "tools": "Tools",
+   "interests": "Off the clock",
+   "testimonials": "Kind words",
+   "present": "Present",
+   "remote": "Remote"
+  },
+  "skillGroups": [
+   {
+    "name": "Product & UX Design",
+    "skills": [
+     "User-centred design",
+     "UX research",
+     "Usability testing",
+     "Wireframing",
+     "High-fidelity prototyping",
+     "Information architecture",
+     "Design systems"
+    ]
+   },
+   {
+    "name": "Graphic & Motion Design",
+    "skills": [
+     "Motion graphics",
+     "AI-assisted animation",
+     "Animated social media content",
+     "Brand identity",
+     "Logo design",
+     "Brand guidelines",
+     "Email design",
+     "Marketing assets"
+    ]
+   },
+   {
+    "name": "Analysis & Operations",
+    "skills": [
+     "Data analysis",
+     "Quality assurance",
+     "Workflow optimisation"
+    ]
+   }
+  ],
+  "interests": [],
+  "testimonials": []
+ },
+ "contactPage": {
+  "title": "Let's Talk",
+  "label": "Contact",
+  "labels": {
+   "email": "Email",
+   "socials": "Elsewhere",
+   "status": "Status"
+  },
+  "form": {
+   "fields": {
+    "name": "Full name",
+    "email": "Email",
+    "company": "Company",
+    "projectType": "Project type",
+    "budget": "Estimated budget",
+    "message": "Project description"
+   },
+   "optionalLabel": "optional",
+   "selectPlaceholder": "Choose one",
+   "projectTypes": [
+    "Product / UX design",
+    "Brand identity",
+    "Graphic design",
+    "Motion design",
+    "Design system",
+    "Something else"
+   ],
+   "budgets": [
+    "Under $1,000",
+    "$1,000 – $5,000",
+    "$5,000 – $10,000",
+    "$10,000+",
+    "Not sure yet"
+   ],
+   "submitLabel": "Send message",
+   "sendingLabel": "Sending…",
+   "successTitle": "Message sent.",
+   "successBody": "Thanks for getting in touch. I'll reply by email.",
+   "privacyNote": "Your details are only used to reply to you.",
+   "directEmailLabel": "Email me instead",
+   "mailSubject": "Project enquiry",
+   "errors": {
+    "name": "Please add your name.",
+    "email": "Please add a valid email address.",
+    "message": "Please tell me a little more (at least 20 characters).",
+    "tooLong": "That's longer than this field allows. Please shorten it.",
+    "tooFast": "That was quick. Please check your message and send it again.",
+    "rateLimited": "Too many messages from your connection. Please try again later, or email me directly.",
+    "notConfigured": "The form isn't connected yet, so your message wasn't sent. Please email me directly instead.",
+    "generic": "Something went wrong and your message wasn't sent. Please try again, or email me directly."
+   }
+  }
+ },
+ "notFoundPage": {
+  "label": "404",
+  "title": "Page not found",
+  "body": "This page doesn't exist, or it has moved. The work is still where it was.",
+  "links": [
+   {
+    "label": "Back to home",
+    "href": "/"
+   },
+   {
+    "label": "See the work",
+    "href": "/work"
+   }
+  ]
+ },
+ "contact": {
+  "headingLines": [
+   "Let's Talk"
+  ],
+  "href": "/contact",
+  "srLabel": "Go to the contact page to start a project"
+ },
+ "footer": {
+  "tagline": "Product, graphic and motion design from Nepal.",
+  "menuLabel": "Menu",
+  "socialsLabel": "Socials",
+  "backToTopLabel": "Back to top"
+ }
+}
