@@ -1,7 +1,7 @@
 /* Prajwal Thapa portfolio: plain CSS, mobile first. */
 @font-face{font-family:"Manrope";src:url("../fonts/Manrope-Variable.woff2") format("woff2");font-weight:200 800;font-display:swap}
-:root{
-  --paper:#f4f3ef;--ink:#111;--muted:#666664;--surface:#fff;--soft:#e9e8e3;--line:rgb(17 17 17 / .12);--status:#3bb45a;--danger:#b42318;
+:root{color-scheme:light;
+  --paper:#ffffff;--ink:#111;--muted:#666664;--surface:#fff;--soft:#e9e8e3;--line:rgb(17 17 17 / .12);--status:#3bb45a;--danger:#b42318;
   --gutter:clamp(20px,5vw,140px);--max:1160px;--section:clamp(64px,6vw,104px);--header:48px;
   --ease:cubic-bezier(.22,1,.36,1);
   --sans:"Manrope",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -23,7 +23,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .muted{color:var(--muted)}.small{font-size:.875rem}
 
 /* type */
-.display{font-size:clamp(2.75rem,9.72vw,8.75rem);line-height:.95;letter-spacing:-.05em;font-weight:600}
+.display{font-size:clamp(2.75rem,8.5vw,8rem);line-height:1.08;letter-spacing:-.04em;font-weight:600}
 .display-sm{font-size:clamp(2.5rem,7vw,6rem);line-height:1;letter-spacing:-.05em;font-weight:600}
 .title{font-size:clamp(2.25rem,3.9vw,3.5rem);line-height:1.1;letter-spacing:-.055em;font-weight:600}
 .h2{font-size:clamp(1.5rem,2.5vw,2.25rem);line-height:1.2;letter-spacing:-.05em;font-weight:600}
@@ -39,7 +39,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 .pill-dark:hover{background:transparent;color:var(--ink)}
 
 /* header */
-.site-header{position:fixed;inset:0 0 auto;z-index:50;background:rgb(244 243 239 / .85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.site-header{position:fixed;inset:0 0 auto;z-index:50;background:rgb(255 255 255 / .88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .bar{height:var(--header);display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:.875rem;font-weight:500}
 .brand{text-decoration:none;font-weight:600}
 .status,.clock{display:none;align-items:center;gap:8px;color:var(--ink)}
@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;paddin
 main{padding-top:var(--header);min-height:70vh}
 
 /* hero */
-.hero{padding-top:clamp(16px,3vw,40px)}
+.hero{padding-top:clamp(32px,6vw,96px)}
 .marquee{overflow:hidden;white-space:nowrap}
 .marquee-track{display:inline-flex;animation:marquee 48s linear infinite}
 .marquee span{font-size:clamp(3.75rem,13vw,13rem);line-height:.9;letter-spacing:-.06em;font-weight:700;padding-right:.35em}

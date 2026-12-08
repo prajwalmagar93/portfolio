@@ -57,7 +57,6 @@ function footer(d) {
   return `<footer class="site-footer">
   <div class="container foot">
     <div class="foot-left">
-      <p class="foot-tag">${esc(c.footer.tagline)}</p>
       <ul class="socials">${c.profile.socials.map((s) => `<li><a href="${esc(s.url)}" rel="noopener noreferrer" target="_blank">${esc(s.label)}</a></li>`).join("")}
         <li><a href="${r}${c.profile.cv.href.slice(1)}" download="${esc(c.profile.cv.fileName)}">${esc(c.profile.cv.label)}</a></li></ul>
       <p class="clock"><span>${esc(c.profile.location)}</span> <time data-nepal-time>--:--</time></p>
@@ -81,7 +80,8 @@ function page({ d, current, title, description, body, bodyClass = "" }) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<meta name="theme-color" content="${c.appearance.colors.paper}">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="${"#ffffff"}">
 <link rel="icon" href="${r}icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${r}css/styles.css">
 <script>document.documentElement.className="js"</script>
@@ -156,7 +156,6 @@ function home() {
   const body = `
 <section class="hero" aria-labelledby="hero-title">
   <h1 id="hero-title" class="sr-only">${esc(name)} — ${esc(h.designation)}</h1>
-  <div class="marquee" aria-hidden="true"><div class="marquee-track">${Array(8).fill(`<span>${esc(h.marqueeText)}</span>`).join("")}</div></div>
   <div class="container hero-copy">
     <p class="display hero-rise">${esc(h.headline)}</p>
     <p class="hero-rise" style="--d:.4s"><a class="pill pill-dark" href="work/">${esc(h.cta.label)}</a></p>
