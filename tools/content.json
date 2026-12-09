@@ -60,7 +60,7 @@
  "header": {
   "menuLabel": "Menu",
   "closeLabel": "Close menu",
-  "emailLabel": "Let's talk",
+  "emailLabel": "Get in touch",
   "socialsLabel": "Socials"
  },
  "home": {
@@ -896,6 +896,33 @@
          "width": 1000,
          "height": 1778,
          "alt": "Happy Saraswati Puja: a veena among lotus flowers, peacock feathers and clouds."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-mahavir-jayanti.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Mahavir Jayanti: a meditating figure in orange robes beside Devanagari lettering on a soft peach background."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-maha-shivaratri.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Maha Shivaratri: a trident and damaru in blue with a dark statue of Shiva on a black background."
+        }
+       },
+       {
+        "media": {
+         "kind": "image",
+         "src": "/media/projects/aok-comm-gyalpo-lhosar.jpg",
+         "width": 1000,
+         "height": 1778,
+         "alt": "Gyalpo Lhosar: a family holding prayer flags beside a stupa and a lamp, on a warm golden background."
         }
        }
       ]
@@ -1898,7 +1925,7 @@
   "testimonials": []
  },
  "contactPage": {
-  "title": "Let's Talk",
+  "title": "Get in touch",
   "label": "Contact",
   "labels": {
    "email": "Email",
@@ -1907,30 +1934,12 @@
   },
   "form": {
    "fields": {
-    "name": "Full name",
+    "name": "Name",
     "email": "Email",
-    "company": "Company",
-    "projectType": "Project type",
-    "budget": "Estimated budget",
-    "message": "Project description"
+    "message": "Message"
    },
    "optionalLabel": "optional",
    "selectPlaceholder": "Choose one",
-   "projectTypes": [
-    "Product / UX design",
-    "Brand identity",
-    "Graphic design",
-    "Motion design",
-    "Design system",
-    "Something else"
-   ],
-   "budgets": [
-    "Under $1,000",
-    "$1,000 – $5,000",
-    "$5,000 – $10,000",
-    "$10,000+",
-    "Not sure yet"
-   ],
    "submitLabel": "Send message",
    "sendingLabel": "Sending…",
    "successTitle": "Message sent.",
@@ -1947,7 +1956,8 @@
     "rateLimited": "Too many messages from your connection. Please try again later, or email me directly.",
     "notConfigured": "The form isn't connected yet, so your message wasn't sent. Please email me directly instead.",
     "generic": "Something went wrong and your message wasn't sent. Please try again, or email me directly."
-   }
+   },
+   "messagePlaceholder": "What are you building and where could I help?"
   }
  },
  "notFoundPage": {
@@ -1967,7 +1977,7 @@
  },
  "contact": {
   "headingLines": [
-   "Let's Talk"
+   "Get in touch"
   ],
   "href": "/contact",
   "srLabel": "Go to the contact page to start a project"

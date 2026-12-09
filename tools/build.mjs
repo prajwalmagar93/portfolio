@@ -298,7 +298,7 @@ function about() {
 function contact() {
   const k = c.contactPage, f = k.form, F = f.fields;
   const field = (id, label, type = "text", req = true, extra = "") => `<div class="field"><label for="${id}">${esc(label)}${req ? "" : ` <span class="muted">(${esc(f.optionalLabel)})</span>`}</label><input id="${id}" name="${id}" type="${type}" ${req ? "required" : ""} ${extra}><p class="err" id="${id}-err" role="alert" hidden></p></div>`;
-  const select = (id, label, list) => `<div class="field"><label for="${id}">${esc(label)} <span class="muted">(${esc(f.optionalLabel)})</span></label><select id="${id}" name="${id}"><option value="">${esc(f.selectPlaceholder)}</option>${list.map((o) => `<option>${esc(o)}</option>`).join("")}</select></div>`;
+  
   const body = `
 <section class="page-head container">
   <p class="eyebrow">${esc(k.label)}</p>
@@ -313,10 +313,7 @@ function contact() {
   <form class="form" novalidate data-mailto="${esc(c.profile.email)}" data-subject="${esc(f.mailSubject)}">
     ${field("name", F.name, "text", true, 'autocomplete="name"')}
     ${field("email", F.email, "email", true, 'autocomplete="email"')}
-    ${field("company", F.company, "text", false, 'autocomplete="organization"')}
-    ${select("projectType", F.projectType, f.projectTypes)}
-    ${select("budget", F.budget, f.budgets)}
-    <div class="field"><label for="message">${esc(F.message)}</label><textarea id="message" name="message" rows="6" required minlength="20"></textarea><p class="err" id="message-err" role="alert" hidden></p></div>
+    <div class="field"><label for="message">${esc(F.message)}</label><textarea id="message" name="message" rows="6" required minlength="20" placeholder="${esc(f.messagePlaceholder)}"></textarea><p class="err" id="message-err" role="alert" hidden></p></div>
     <p class="muted small">${esc(f.privacyNote)}</p>
     <button class="pill pill-dark" type="submit">${esc(f.submitLabel)}</button>
     <p class="form-note" role="status" hidden data-note></p>
