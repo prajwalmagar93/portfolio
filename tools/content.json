@@ -484,9 +484,9 @@
        "kind": "video",
        "src": "/media/projects/aok-how-it-works.mp4",
        "poster": "/media/projects/aok-how-it-works-poster.jpg",
-       "width": 1080,
-       "height": 1350,
-       "alt": "Motion graphic explaining how a-OK Enterprise gifting works."
+       "width": 1920,
+       "height": 1080,
+       "alt": "Widescreen motion graphic explaining how a-OK Enterprise gifting works in four steps."
       },
       "caption": "How it works: a short motion graphic for a-OK Enterprise."
      },
